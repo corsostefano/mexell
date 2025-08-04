@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--====== Favicon ======-->
+    <link rel="shortcut icon" href="assets/img/mexell_favicon.png" type="image/x-icon">
+
+    <!--====== REMIXICONS ======-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+
+    <!--====== SWIPER CSS ======-->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+
+    <!--====== BOOTSTRAP CSS ======-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!--====== CSS ======-->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <title>Mexell S.A. - Ingeniería de Precisión</title>
+</head>
+<body>
+     <!--====== HEADER ======-->
+     <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <img id="logo" class="logo" src="assets/img/mexell_logo_white.png" alt="Mexell Logo">
+            </a>
+        
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li>
+                        <a href="#home" class="nav__link active-link">Inicio</a>
+                    </li>
+        
+                     <li>
+                        <a href="#about" class="nav__link">Empresa</a>
+                    </li>
+    
+                     <li>
+                        <a href="#services" class="nav__link">Servicios</a>
+                    </li>
+    
+                    <li>
+                       <a href="#projects" class="nav__link">Proyectos</a>
+                   </li>
+    
+                     <li>
+                        <a href="#contact" class="button">Contacto</a>
+                    </li>
+    
+                </ul>
+    
+                <!-- Close button -->
+                <div class="nav__close " id="nav-close">
+                    <i class="ri-close-large-line"></i>
+                </div>
+            </div>
+            <!-- Toggle menu -->
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="ri-apps-2-line"></i>
+            </div>
+        </nav>
+
+     </header>
+     <div id="menu-overlay" class="menu-overlay"></div>
+    
+      <!--====== MAIN ======-->
+      <main class="main">
+
+        <!-- ======== HOME ======= -->
+        <section class="home section" id="home">
+            <!-- Video de fondo -->
+            <video autoplay muted loop playsinline class="home__video">
+                <source src="assets/video/home-video.mp4" type="video/mp4">
+                Tu navegador no soporta video HTML5.
+            </video>
+
+            <!-- Capa oscura encima del video -->
+            <div class="home__overlay"></div>
+
+            <!-- Contenido principal -->
+            <div class="home__container container grid">
+                <div class="home__content grid">
+                <div class="home__data">
+                    <h1 class="home__title">Mexell S.A.</h1>
+                    <span class="home__badge">
+                         <i class="ri-shield-star-line"></i> 70 años de Precisión y Confiabilidad
+                    </span>
+                    <p class="home__description">
+                    Ingeniería y soluciones metalúrgicas de alta precisión.  
+                    Diseñamos, fabricamos y desarrollamos con excelencia para las industrias más exigentes.
+                    </p>
+
+                    <div class="home__buttons">
+                    <a href="#services" class="button">Solicitar Asesoramiento</a>
+                    <a href="#projects" class="button button--outline">Ver Proyectos</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ======== swipe ======= -->
+         <section class="trust-carousel swiper mySwiper trust-carousel_mod">
+            <div class="trust-carousel__text trust-carousel__text_mod">
+                <p>Líderes Globales Confían en Nosotros</p>
+            </div>
+
+            <div class="swiper-wrapper ">
+                <!-- Slide de logos -->
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-1.png" alt="Logo 1" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-2.png" alt="Logo 2" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-3.png" alt="Logo 3" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-4.png" alt="Logo 4" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-5.png" alt="Logo 5" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-6.png" alt="Logo 6" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-7.png" alt="Logo 7" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-8.png" alt="Logo 8" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-9.png" alt="Logo 9" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-10.png" alt="Logo 10" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-11.png" alt="Logo 11" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-12.png" alt="Logo 12" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-13.png" alt="Logo 13" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-14.png" alt="Logo 14" /></div>
+                <div class="swiper-slide swiper-slide_mod"><img src="assets/img/logo-15.png" alt="Logo 15" /></div>
+            </div>
+        </section>
+
+
+        <!-- ======== ABOUT ======= -->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+                <div class="about__data">
+                    <span class="section__subtitle">MEXELL, más que una empresa:</span>
+                    <h2 class="section__title">Su Socio Estratégico en Precisión y Rendimiento Industrial.</h2>
+                    <p class="about__description">
+                        Nos enfocamos en entender las particularidades de cada proyecto para ofrecer soluciones efectivas y sostenibles, respaldadas por una cultura de mejora continua y altos estándares de calidad.
+                    </p>
+
+                    <ul class="about__list grid">
+                        <li class="about__list-item">
+                            <i class="bi bi-award"></i>
+                            <span>70 Años de Experiencia</span>
+                        </li>
+                        <li class="about__list-item">
+                            <i class="bi bi-person-check"></i>
+                            <span>Soluciones 100% Personalizadas</span>
+                        </li>
+                        <li class="about__list-item">
+                            <i class="bi bi-lightbulb"></i>
+                            <span>Innovación Constante</span>
+                        </li>
+                        <li class="about__list-item">
+                            <i class="bi bi-check2-circle"></i>
+                            <span>Calidad y Precisión</span>
+                        </li>
+                    </ul>
+
+                    <div class="container_button-about">
+                        <a href="#projects" class="button button__about">Ver más</a>
+
+                    </div>
+
+                </div>
+
+                <div class="about__images">
+                    <img src="assets/img/about-img-1.png" alt="" class="about__img-1">
+                    <img src="assets/img/about-img-2.png" alt="" class="about__img-2">
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ======== SERVICES ======= -->
+        <section class="services section" id="services">
+            <div class="services__container container">
+                <div class="services__data">
+                    <div>
+                        <span class="section__subtitle">SERVICIOS & SOLUCIONES</span>
+                        <h2 class="section__title">Soluciones Integrales en Metalúrgica de Precisión</h2>
+                    </div>
+
+                    <p class="services__description">Desde la ingeniería conceptual hasta la fabricación de piezas críticas</p>
+                    <a href="#contact" class="button">Solicitar Asesoramiento</a>
+                </div>
+
+                <div class="services__swiper swiper">
+                    <div class="swiper-wrapper">
+                        <article class="services__card swiper-slide">
+                            <div class="services__icon">
+                                <i class="ri-ruler-2-fill"></i>
+                            </div>
+                            <h3 class="services__title">Ingeniería y Diseño</h3>
+                            <p>Desarrollo técnico a medida.</p>
+                            <a href="ingenieria_diseño.html">Ver Soluciones Ing.</a>
+                        </article>
+
+                        <article class="services__card swiper-slide">
+                            <div class="services__icon">
+                                <i class="ri-tools-fill"></i>
+                            </div>
+                            <h3 class="services__title">Fabricación y Mecanizado</h3>
+                            <p>Precisión con tecnología CNC.</p>
+                              <a href="">Explorar Capacidades Fab.</a>
+                        </article>
+
+                        <article class="services__card swiper-slide">
+                            <div class="services__icon">
+                                <i class="ri-timer-line"></i>
+                            </div>
+                            <h3 class="services__title">Optimización OEE / SMED</h3>
+                            <p>Reducimos tus tiempos improductivos.</p>
+                              <a href="oee&smed.html">Mejorar mi OEE.</a>
+                        </article>
+
+                        <article class="services__card swiper-slide">
+                            <div class="services__icon">
+                                   <i class="bi bi-wrench-adjustable"></i>
+                            </div>
+                            <h3 class="services__title">Mantenimiento y Optimización</h3>
+                            <p>Planes preventivos y correctivos.</p>
+                              <a href="">Consultar Serv. Mant.</a>
+                        </article>
+                    </div>
+
+                </div>
+                <!-- Navigation buttons-->
+                 <div class="swiper-button-next">
+                   <i class="ri-arrow-right-line"></i>
+                 </div>
+
+                 <div class="swiper-button-prev">
+                    <i class="ri-arrow-left-line"></i>
+                 </div>
+
+            </div>
+            <div class="services__shape">
+
+            </div>
+        </section>
+
+        <!-- ======== PROJECTS ======= -->
+        <section class="projects section" id="projects">
+            <span class="section__subtitle">PROYECTOS DESTACADOS</span>
+            <h2 class="section__title">70 años creando soluciones únicas para los desafíos más exigentes.</h2>
+           
+            
+           
+            <div class="projects__container container grid" >
+                <article class="projects__card">
+                    <img src="assets/img/projects-img-1.png" alt="" class="projects__img">
+
+                    <div class="projects__data">
+                        <span></span>
+                        <h2 class="projects__title">Tecnología e Innovación Avanzada</h2>
+                        <span class="projects__date"></span>
+
+                        <p>
+                            Exploramos los límites de la tecnología con soluciones innovadoras para los sectores aeronáutico, espacial y energético.
+                        </p>
+
+                  
+                    </div>
+                </article>
+
+                <article class="projects__card">
+                    <img src="assets/img/projects-img-2.png" alt="" class="projects__img">
+
+                    <div class="projects__data">
+                        <span></span>
+                        <h2 class="projects__title">Medicina y Farmacia</h2>
+                        <span class="projects__date"></span>
+
+                        <p>
+                            Soluciones para la vida. <br> Desarrollamos componentes críticos para el sector salud y farmacéutico.
+                        </p>
+
+                     
+                    </div>
+                </article>
+
+                <article class="projects__card">
+                    <img src="assets/img/projects-img-3.png" alt="" class="projects__img">
+
+                    <div class="projects__data">
+                        <span></span>
+                        <h2 class="projects__title">Alimentos y Consumo Masivo</h2>
+                        <span class="projects__date"></span>
+
+                        <p>
+                            Eficiencia que perdura en el tiempo. <br> Brindamos soluciones a medida para grandes marcas del consumo masivo.
+                        </p>
+
+                
+                    </div>
+                </article>
+
+            </div>
+        
+        </section>
+        <!-- ======== CONTACT ======= -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <span class="section__subtitle">¿Listos para Optimizar? Hablemos.</span>
+                <h2 class="section__title">Elija la forma más cómoda para contactarnos</h2>
+
+                <div class="contact__container grid">
+                    <img src="assets/img/contact-img.png" alt="" class="contact__img">
+
+               
+                    <div class="contact__data grid">
+                        <!-- Ubicación -->
+                        <div class="contact__card" id="openMapModal" style="cursor: pointer;">
+                            <div class="contact__icon">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <h3 class="contact__title">Nuestra Ubicación <br> Principal</h3>
+                            <address class="contact__info">
+                                CABA, Argentina <br>
+                                Machaín 4729 
+                            </address>
+                        </div>
+
+                        <!-- Teléfonos -->
+
+                        <div class="contact__card" >
+                            <div class="contact__icon">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <h3 class="contact__title">Llámanos directamente</h3>
+                            <address class="contact__info">
+                                +54 11 4542 7353 <br>
+                                +54 11 4545 2373
+                            </address>
+                        </div>
+                          <!-- Canales de Atención -->
+                        <div class="contact__card">
+                            <div class="contact__icon">
+                                <i class="ri-message-3-line"></i>
+                            </div>
+                            <h3 class="contact__title">Canales de Atención <br> Directa</h3>
+                            <div class="contact__social">
+                                <a href="https://wa.me/5491123146083" title="WhatsApp" target="_blank" class="contact__social-link" aria-label="WhatsApp">
+                                    <i class="ri-whatsapp-line"></i>
+                                </a>
+                                <button class="contact__social-link contact__modal-btn" title="Correo directo" aria-label="Correo directo">
+                                    <i class="ri-mail-line"></i>
+                                </button>
+                                <a href="https://calendly.com/reuniones-mexell/30min" title="Agendar videollamada" target="_blank" class="contact__social-link" aria-label="Agendar videollamada">
+                                    <i class="ri-calendar-check-fill"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+              
+                </div>
+            </div>
+        </section>
+        <!-- ========== FAQ ========== -->
+      <section class="faq section bg-light py-5" id="faq">
+            <div class="container">
+                 <span class="section__subtitle">CENTRO DE AYUDA</span>
+                 <h2 class="section__title">Encuentre respuestas rápidas a sus preguntas más comunes.</h2>
+
+                <!-- Acordeón Principal -->
+                <div class="accordion" id="mainFaqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="mainFaqHeading">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mainFaqCollapse">
+                        Preguntas Frecuentes
+                    </button>
+                    </h2>
+                    <div id="mainFaqCollapse" class="accordion-collapse collapse" data-bs-parent="#mainFaqAccordion">
+                    <div class="accordion-body">
+                        
+                        <!-- Acordeón Secundario Interno -->
+                        <div class="accordion" id="nestedFaqAccordion">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="nestedHeading1">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nestedCollapse1">
+                                ¿Qué tipo de soluciones ofrece Mexell S.A.?
+                            </button>
+                            </h2>
+                            <div id="nestedCollapse1" class="accordion-collapse collapse" data-bs-parent="#nestedFaqAccordion">
+                            <div class="accordion-body">
+                                Ofrecemos soluciones avanzadas en diseño, ingeniería, automatización y fabricación industrial a medida.
+                            </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="nestedHeading2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nestedCollapse2">
+                                ¿Atienden empresas pequeñas o solo grandes corporaciones?
+                            </button>
+                            </h2>
+                            <div id="nestedCollapse2" class="accordion-collapse collapse" data-bs-parent="#nestedFaqAccordion">
+                            <div class="accordion-body">
+                                Trabajamos con startups, PYMES y grandes industrias, adaptando cada solución a sus necesidades.
+                            </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="nestedHeading3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nestedCollapse3">
+                                ¿Mexell realiza proyectos personalizados?
+                            </button>
+                            </h2>
+                            <div id="nestedCollapse3" class="accordion-collapse collapse" data-bs-parent="#nestedFaqAccordion">
+                            <div class="accordion-body">
+                                Sí, diseñamos soluciones 100% a medida para cada cliente, desde la idea hasta la implementación final.
+                            </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="nestedHeading4">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nestedCollapse4">
+                                ¿Dónde operan o tienen cobertura?
+                            </button>
+                            </h2>
+                            <div id="nestedCollapse4" class="accordion-collapse collapse" data-bs-parent="#nestedFaqAccordion">
+                            <div class="accordion-body">
+                                Estamos ubicados en la Ciudad de Buenos Aires, Argentina, y contamos con capacidad de atención nacional e internacional.
+                            </div>
+                            </div>
+                        </div>
+
+                        </div>
+                        <!-- Fin del Acordeón Secundario -->
+
+                    </div>
+                    </div>
+                </div>
+                </div>
+
+                <!-- CTA final -->
+                <p class="text-center mt-5" style="color: var(--text-color); font-size: var(--normal-font-size);">
+                ¿No encontró su respuesta aquí?
+                </p>
+                <a href="#contact" class="button btn d-block mx-auto mt-2" style="max-width: 250px;">
+                Contactar a un Experto
+                </a>
+            </div>
+        </section>
+       
+        <!-- ======== Modal de ubicaciones ======= -->
+        <div id="mapModal" class="modal">
+            <div class="modal__content">
+                <span class="modal__close" id="closeMapModal">&times;</span>
+                <h2 class="modal__title">Nuestras Ubicaciones</h2>
+
+                <div class="modal__location">
+                <h3>Sede Principal</h3>
+                <p>Machaín 4729, Ciudad Autónoma, Buenos Aires</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3286.1416242447785!2d-58.49596712557819!3d-34.549966954659254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb6e9d8de44d9%3A0x8812aef97279551b!2sMacha%C3%ADn%204729%2C%20C1430%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires%2C%20Argentina!5e0!3m2!1ses-419!2sve!4v1753819877099!5m2!1ses-419!2sve" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <div class="modal__location">
+                <h3>Planta Industrial</h3>
+                <p>Av. Frondizi 1945 (B1629), Buenos Aires, Argentina </p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26324.067815195427!2d-59.00619278916012!3d-34.439238299999985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc8263dd354b33%3A0xa1c70087ec48b3d3!2sParque%20Industrial%20Pilar!5e0!3m2!1ses-419!2sve!4v1753820060207!5m2!1ses-419!2sve" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- =========== MODAL FORMULARIO DE CORREO =========== -->
+        <div class="contact__modal" id="contactModal">
+            <div class="contact__modal-content">
+                <span class="contact__modal-close" id="modalClose">&times;</span>
+                <h3 class="contact__modal-title">Enviar mensaje directo</h3>
+                <form action="https://formsubmit.co/info@mexell.com.ar" method="POST" class="contact__form">
+                <input type="text" name="name" placeholder="Tu nombre" required class="contact__input">
+                <input type="email" name="email" placeholder="Tu correo" required class="contact__input">
+                <textarea name="message" rows="4" placeholder="Tu mensaje" required class="contact__textarea"></textarea>
+                <button type="submit" class="button">Enviar</button>
+                </form>
+            </div>
+        </div>
+      </main>
+
+
+       <!--====== FOOTER ======-->
+       <footer class="footer">
+            <div class="footer">
+                <div class="footer__container container grid">
+                    <div class="footer__logo-container">
+                        <a href="#" class="footer__logo">
+                            <img class="logo" src="assets/img/mexell_logo_white.png" alt="">
+                        </a>
+                    
+                        <p class="footer__description">Ingeniería y soluciones metalúrgicas</p>
+                    
+                        <address class="footer__email">Email: info@mexell.com.ar</address>
+                    </div>
+
+                  <div class="footer__content grid">
+                        <div>
+                            <h3 class="footer__title">Empresa</h3>
+                            <ul class="footer__links">
+                            <li><a href="#about" class="footer__link">Quienes somos</a></li>
+                            <li><a href="#services" class="footer__link">Servicios</a></li>
+                            <li><a href="#projects" class="footer__link">Proyectos</a></li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="footer__title">Información</h3>
+                            <ul class="footer__list">
+                            <li><address class="footer__info">CABA - Argentina <br> Machaín 4729 (C1430DZ1)</address></li>
+                            <li><address class="footer__info">+54 11 4542 7353</address></li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="footer__title">Redes Sociales</h3>
+                            <div class="footer__social">
+                            <a href="https://www.facebook.com/" target="_blank" class="footer__social-link">
+                                <i class="ri-facebook-circle-line"></i>
+                            </a>
+                            <a href="https://www.instagram.com/" target="_blank" class="footer__social-link">
+                                <i class="ri-instagram-line"></i>
+                            </a>
+                            <a href="https://www.twitter.com/" target="_blank" class="footer__social-link">
+                                <i class="ri-twitter-x-line"></i>
+                            </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <span class="footer__copy">
+                    &#169; 2025 Mexell S.A. - Todos los derechos reservados.
+                </span>
+            </div>
+       </footer>
+
+        <!--====== SCROLL UP ======-->
+        <a href="#" class="scrollup" id="scroll-up" >
+            <i class="ri-arrow-up-line"></i>
+        </a>
+
+        <!--====== SCROLLREVEAL ======-->
+        <script src="assets/js/scrollreveal.min.js"></script>
+
+        <!--====== SWIPER JS ======-->
+        <script src="assets/js/swiper-bundle.min.js"></script>
+
+        <!--====== BOOTSTRAP ======-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!--====== MAIN JS ======-->
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
